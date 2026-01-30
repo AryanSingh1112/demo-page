@@ -1,0 +1,9 @@
+- [x] Verify that the copilot-instructions.md file in the .github directory is created.
+- [x] Clarify Project Requirements (Next.js App Router, TypeScript).
+- [x] Scaffold the Project.
+- [x] Customize the Project (fixed lint/errors, dependencies).
+- [x] Install Required Extensions (none required).
+- [x] Compile the Project (dependencies installed, lint clean).
+- [ ] Create and Run Task (not required).
+- [ ] Launch the Project (awaiting confirmation).
+- [x] Ensure Documentation is Complete (README exists, checklist updated).
